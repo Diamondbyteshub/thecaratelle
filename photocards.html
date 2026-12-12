@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Photocards | SEVENTEEN Photo Archive</title>
+  <link rel="stylesheet" href="photocards.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    SEVENTEEN <span>PHOTO ARCHIVE</span>
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="photocards.html">All Photocards</a>
+    <a href="index.html#members">Members</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="page-heading">
+    <p class="eyebrow">THE COMPLETE COLLECTION</p>
+    <h1>Photocard Archive</h1>
+    <p>Discover and explore SEVENTEEN photocards.</p>
+  </section>
+
+  <section class="filters">
+
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search member, album, store or event..."
+    >
+
+    <div class="filter-grid">
+      <select id="memberFilter">
+        <option value="">All Members</option>
+      </select>
+
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+      </select>
+
+      <select id="albumFilter">
+        <option value="">All Albums</option>
+      </select>
+
+      <select id="storeFilter">
+        <option value="">All Stores</option>
+      </select>
+
+      <select id="sortFilter">
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+        <option value="member">Member A–Z</option>
+        <option value="album">Album A–Z</option>
+      </select>
+    </div>
+
+    <div class="filter-bottom">
+      <span id="resultCount">Loading photocards...</span>
+      <button id="clearFilters">Clear Filters</button>
+    </div>
+
+  </section>
+
+  <section id="cardGrid" class="card-grid"></section>
+
+  <div id="emptyMessage" class="empty-message" hidden>
+    <h3>No photocards found</h3>
+    <p>Try changing your search or filters.</p>
+  </div>
+
+</main>
+
+<footer>
+  <h3>SEVENTEEN PHOTO ARCHIVE</h3>
+  <p>A fan-created photocard reference project.</p>
+  <p>Made with love for CARATs 💎</p>
+</footer>
+
+<script src="photocards.js"></script>
+</body>
+</html>
