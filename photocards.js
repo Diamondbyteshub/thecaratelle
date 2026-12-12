@@ -33,10 +33,10 @@ function addOptions(selectId, values) {
 async function loadArchive() {
   try {
     const responses = await Promise.all([
-      fetch("data/photocards.json"),
-      fetch("data/members.json"),
-      fetch("data/categories.json")
-    ]);
+  fetch("data/photocards.json?t=" + Date.now(), { cache: "no-store" }),
+  fetch("data/members.json?t=" + Date.now(), { cache: "no-store" }),
+  fetch("data/categories.json?t=" + Date.now(), { cache: "no-store" })
+]);
 
     if (responses.some(response => !response.ok)) {
       throw new Error("Could not load database files.");
