@@ -1,2 +1,3 @@
-# seventeen-photocard-archive
-A comprehensive SEVENTEEN photocard reference archive covering all 13 members.
+# The Caratelle
+THE SEVENTEEN COLLECTOR'S LIBRARY
+Every piece tells a story.
