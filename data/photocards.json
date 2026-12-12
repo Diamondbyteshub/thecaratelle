@@ -1,9 +1,30 @@
-
 [
   {
     "card_id": "DK-000001",
     "group": "SEVENTEEN",
-    "members": ["DK"],
+    "members": [
+      "DK"
+    ],
+    "era": "FML",
+    "album": "FML",
+    "category": "ALBUM",
+    "subcategory": "Regular Album PC",
+    "store": "",
+    "event": "",
+    "version": "A",
+    "front_image": "assets/photocards/DK-000001-front.webp",
+    "back_image": "assets/photocards/DK-000001-back.webp",
+    "release_year": 2023,
+    "source_url": "",
+    "verification": "unverified",
+    "notes": ""
+  },
+  {
+    "card_id": "SK-000001",
+    "group": "SEVENTEEN",
+    "members": [
+      "Seungkwan"
+    ],
     "era": "FML",
     "album": "FML",
     "category": "ALBUM",
@@ -19,22 +40,24 @@
     "notes": ""
   },
   {
-    "card_id": "SK-000001",
+    "card_id": "OT-000001",
     "group": "SEVENTEEN",
-    "members": ["Seungkwan"],
+    "members": [
+      "DK",
+      "Seungkwan"
+    ],
     "era": "FML",
     "album": "FML",
-    "category": "ALBUM",
-    "subcategory": "Regular Album PC",
-    "store": "",
-    "event": "",
+    "category": "POB",
+    "subcategory": "Weverse",
+    "store": "Weverse",
+    "event": "FML Benefit",
     "version": "A",
     "front_image": "",
     "back_image": "",
     "release_year": 2023,
     "source_url": "",
     "verification": "unverified",
-    "notes": ""
+    "notes": "Sample unit record"
   }
 ]
-
