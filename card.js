@@ -15,7 +15,9 @@ async function loadCard() {
   const id = new URLSearchParams(location.search).get("id");
 
   try {
-    const response = await fetch("data/photocards.json");
+    const response = await fetch("data/photocards.json?t=" + Date.now(), {
+  cache: "no-store"
+});
     if (!response.ok) throw new Error("Database unavailable.");
 
     const cards = await response.json();
