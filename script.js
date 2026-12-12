@@ -38,8 +38,9 @@ async function loadArchive() {
 }
 
 function selectMember(slug) {
-  alert("Member selected: " + slug +
-        ". Photocard gallery coming soon!");
+  window.location.href =
+    "photocards.html?member=" + encodeURIComponent(slug);
+}
 }
 
 loadArchive();
