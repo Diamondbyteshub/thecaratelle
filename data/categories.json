@@ -1,0 +1,13 @@
+[
+  {"id":"ALBUM","name":"Album Photocards"},
+  {"id":"POB","name":"Pre-Order Benefits"},
+  {"id":"LD","name":"Lucky Draw"},
+  {"id":"FS","name":"Fansign"},
+  {"id":"BC","name":"Broadcast"},
+  {"id":"CON","name":"Concert & Fanmeeting"},
+  {"id":"SG","name":"Season's Greetings"},
+  {"id":"DVD","name":"DVD & Blu-ray"},
+  {"id":"JP","name":"Japanese Releases"},
+  {"id":"SP","name":"Special Merchandise"},
+  {"id":"OTH","name":"Other"}
+]
