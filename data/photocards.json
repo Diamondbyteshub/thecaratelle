@@ -1,1 +1,40 @@
-[]
+
+[
+  {
+    "card_id": "DK-000001",
+    "group": "SEVENTEEN",
+    "members": ["DK"],
+    "era": "FML",
+    "album": "FML",
+    "category": "ALBUM",
+    "subcategory": "Regular Album PC",
+    "store": "",
+    "event": "",
+    "version": "A",
+    "front_image": "",
+    "back_image": "",
+    "release_year": 2023,
+    "source_url": "",
+    "verification": "unverified",
+    "notes": ""
+  },
+  {
+    "card_id": "SK-000001",
+    "group": "SEVENTEEN",
+    "members": ["Seungkwan"],
+    "era": "FML",
+    "album": "FML",
+    "category": "ALBUM",
+    "subcategory": "Regular Album PC",
+    "store": "",
+    "event": "",
+    "version": "A",
+    "front_image": "",
+    "back_image": "",
+    "release_year": 2023,
+    "source_url": "",
+    "verification": "unverified",
+    "notes": ""
+  }
+]
+
