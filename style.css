@@ -77,14 +77,17 @@ nav a:hover {
    HERO SECTION
    ======================================== */
 
+
+/* HERO — MORE SPACIOUS EDITORIAL LAYOUT */
+
 .hero {
-  min-height: 570px;
+  min-height: 680px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 110px 20px 100px;
+  padding: 130px 20px 120px;
   background: var(--ivory);
 }
 
@@ -93,46 +96,47 @@ nav a:hover {
   font-weight: 500;
   letter-spacing: 4px;
   color: var(--champagne);
-  margin-bottom: 27px;
+  margin-bottom: 45px;
 }
 
 .hero-divider {
   width: 42px;
   height: 1px;
   background: var(--champagne);
-  margin-bottom: 28px;
+  margin-bottom: 45px;
 }
 
 .hero h1 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(55px, 9vw, 100px);
+  font-size: clamp(60px, 9vw, 105px);
   font-weight: 400;
-  letter-spacing: 9px;
-  line-height: 1;
+  letter-spacing: 12px;
+  line-height: 1.1;
   color: var(--navy);
 }
 
 .tagline {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 26px;
+  font-size: 30px;
   font-style: italic;
+  font-weight: 400;
   color: var(--champagne);
-  margin-top: 25px;
+  margin-top: 45px;
 }
 
 .hero-description {
   max-width: 470px;
   font-size: 13px;
-  line-height: 2;
+  line-height: 2.2;
   color: var(--text-muted);
-  margin: 22px auto 35px;
+  margin: 35px auto 45px;
 }
 
 .explore-btn {
   display: inline-flex;
   align-items: center;
   gap: 18px;
-  padding: 16px 27px;
+  padding: 17px 32px;
   border: 1px solid var(--navy);
   color: var(--navy);
   text-decoration: none;
@@ -141,21 +145,13 @@ nav a:hover {
   transition: all .3s ease;
 }
 
-.explore-btn span {
-  font-size: 15px;
-}
-
-.explore-btn:hover {
-  background: var(--navy);
-  color: var(--white);
-}
-
 .hero-note {
-  margin-top: 55px;
+  margin-top: 75px;
   font-size: 9px;
   letter-spacing: 2px;
   color: var(--silver);
 }
+
 
 
 /* ========================================
