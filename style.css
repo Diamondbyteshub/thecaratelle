@@ -3,16 +3,21 @@
    CARATELLE — VISUAL IDENTITY
    ======================================== */
 
+
 :root {
-  --navy: #26374A;
-  --navy-light: #3D5065;
-  --ivory: #F7F5F0;
+  --navy: #354B60;
+  --navy-light: #526A80;
+
+  --ivory: #F3F6F8;
   --white: #FFFFFF;
-  --champagne: #B5A38C;
-  --silver: #A8B2BE;
-  --text-muted: #858B91;
-  --border: #E8E4DC;
+
+  --champagne: #9AABBC;
+  --silver: #B7C5D0;
+
+  --text-muted: #7F8D99;
+  --border: #DCE6ED;
 }
+
 
 * {
   margin: 0;
