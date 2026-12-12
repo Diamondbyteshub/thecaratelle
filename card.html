@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photocard Details | SEVENTEEN Photo Archive</title>
+  <link rel="stylesheet" href="photocards.css">
+  <style>
+    .detail-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 40px;
+      margin-top: 35px;
+    }
+    .detail-image {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 3 / 4;
+      object-fit: contain;
+      background: #edf2fa;
+      border-radius: 8px;
+    }
+    .detail-info p {
+      padding: 12px 0;
+      border-bottom: 1px solid #e7edf5;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .detail-info strong {
+      display: inline-block;
+      width: 125px;
+      color: #526783;
+    }
+    .back-link {
+      color: #7899ca;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    @media(max-width: 650px) {
+      .detail-layout { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    SEVENTEEN <span>PHOTO ARCHIVE</span>
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="photocards.html">All Photocards</a>
+  </nav>
+</header>
+
+<main class="container">
+  <a href="photocards.html" class="back-link">
+    ← Back to Photocard Archive
+  </a>
+
+  <div id="cardDetails">
+    Loading photocard...
+  </div>
+</main>
+
+<footer>
+  <h3>SEVENTEEN PHOTO ARCHIVE</h3>
+  <p>A fan-created photocard reference project.</p>
+  <p>Made with love for CARATs 💎</p>
+</footer>
+
+<script src="card.js"></script>
+</body>
+</html>
