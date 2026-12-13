@@ -1,15 +1,16 @@
+
 [
-  {"id":"SVT01","name":"S.Coups","slug":"scoups"},
-  {"id":"SVT02","name":"Jeonghan","slug":"jeonghan"},
-  {"id":"SVT03","name":"Joshua","slug":"joshua"},
-  {"id":"SVT04","name":"Jun","slug":"jun"},
-  {"id":"SVT05","name":"Hoshi","slug":"hoshi"},
-  {"id":"SVT06","name":"Wonwoo","slug":"wonwoo"},
-  {"id":"SVT07","name":"Woozi","slug":"woozi"},
-  {"id":"SVT08","name":"DK","slug":"dk"},
-  {"id":"SVT09","name":"Mingyu","slug":"mingyu"},
-  {"id":"SVT10","name":"The8","slug":"the8"},
-  {"id":"SVT11","name":"Seungkwan","slug":"seungkwan"},
-  {"id":"SVT12","name":"Vernon","slug":"vernon"},
-  {"id":"SVT13","name":"Dino","slug":"dino"}
+  {"id":"SVT01","name":"S.Coups","slug":"scoups","profile_image":"assets/members/scoups.webp"},
+  {"id":"SVT02","name":"Jeonghan","slug":"jeonghan","profile_image":"assets/members/jeonghan.webp"},
+  {"id":"SVT03","name":"Joshua","slug":"joshua","profile_image":"assets/members/joshua.webp"},
+  {"id":"SVT04","name":"Jun","slug":"jun","profile_image":"assets/members/jun.webp"},
+  {"id":"SVT05","name":"Hoshi","slug":"hoshi","profile_image":"assets/members/hoshi.webp"},
+  {"id":"SVT06","name":"Wonwoo","slug":"wonwoo","profile_image":"assets/members/wonwoo.webp"},
+  {"id":"SVT07","name":"Woozi","slug":"woozi","profile_image":"assets/members/woozi.webp"},
+  {"id":"SVT08","name":"DK","slug":"dk","profile_image":"assets/members/dk.webp"},
+  {"id":"SVT09","name":"Mingyu","slug":"mingyu","profile_image":"assets/members/mingyu.webp"},
+  {"id":"SVT10","name":"The8","slug":"the8","profile_image":"assets/members/the8.webp"},
+  {"id":"SVT11","name":"Seungkwan","slug":"seungkwan","profile_image":"assets/members/seungkwan.webp"},
+  {"id":"SVT12","name":"Vernon","slug":"vernon","profile_image":"assets/members/vernon.webp"},
+  {"id":"SVT13","name":"Dino","slug":"dino","profile_image":"assets/members/dino.webp"}
 ]
